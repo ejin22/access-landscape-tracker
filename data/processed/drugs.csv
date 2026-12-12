@@ -1,0 +1,6 @@
+﻿drug_id,drug_name,brand_name,generic_name,manufacturer,mechanism_of_action,therapeutic_area,primary_indication
+1,Ozempic (semaglutide),Ozempic,semaglutide,Novo Nordisk,GLP-1 receptor agonist,Cardiometabolic (Diabetes & Obesity),Type 2 Diabetes Mellitus
+2,Wegovy (semaglutide),Wegovy,semaglutide,Novo Nordisk,GLP-1 receptor agonist,Cardiometabolic (Diabetes & Obesity),Obesity / Weight Management
+3,Mounjaro (tirzepatide),Mounjaro,tirzepatide,Eli Lilly,Dual GIP/GLP-1 receptor agonist,Cardiometabolic (Diabetes & Obesity),Type 2 Diabetes & Obesity
+4,Saxenda (liraglutide),Saxenda,liraglutide,Novo Nordisk,GLP-1 receptor agonist,Cardiometabolic (Diabetes & Obesity),Obesity / Weight Management
+5,Trulicity (dulaglutide),Trulicity,dulaglutide,Eli Lilly,GLP-1 receptor agonist,Cardiometabolic (Diabetes & Obesity),Type 2 Diabetes Mellitus

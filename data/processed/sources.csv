@@ -1,0 +1,16 @@
+﻿source_id,drug_id,market_id,source_name,source_url,document_type,publication_date,local_file_path
+1,1,1,NICE NG28 / BNF,https://www.nice.org.uk/guidance/ng28,HTA / Regulatory Guidance,2022-03-31,
+2,2,1,NICE TA875,https://www.nice.org.uk/guidance/ta875,HTA / Regulatory Guidance,2023-03-08,C:\Users\Eshaan\OneDrive\Desktop\access-landscape-tracker\data\raw\uk_nice_ta875_wegovy.txt
+3,3,1,NICE TA1026,https://www.nice.org.uk/guidance/ta1026,HTA / Regulatory Guidance,2024-12-23,C:\Users\Eshaan\OneDrive\Desktop\access-landscape-tracker\data\raw\uk_nice_ta1026_mounjaro.txt
+4,4,1,NICE TA664,https://www.nice.org.uk/guidance/ta664,HTA / Regulatory Guidance,2020-12-09,C:\Users\Eshaan\OneDrive\Desktop\access-landscape-tracker\data\raw\uk_nice_ta664_saxenda.txt
+5,5,1,NICE NG28 / NHSBSA,https://www.nice.org.uk/guidance/ng28,HTA / Regulatory Guidance,2022-03-31,
+6,1,2,G-BA AMNOG Resolution (2019-05-02),https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/,HTA / Regulatory Guidance,2019-05-02,C:\Users\Eshaan\OneDrive\Desktop\access-landscape-tracker\data\raw\de_gba_ozempic_amnog.txt
+7,2,2,G-BA / SGB V §34,https://www.g-ba.de/,HTA / Regulatory Guidance,2023-07-01,
+8,3,2,G-BA AMNOG Resolution (2024-05-02),https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/,HTA / Regulatory Guidance,2024-05-02,C:\Users\Eshaan\OneDrive\Desktop\access-landscape-tracker\data\raw\de_gba_mounjaro_amnog.txt
+9,4,2,G-BA / SGB V §34,https://www.g-ba.de/,HTA / Regulatory Guidance,2016-01-01,
+10,5,2,G-BA AMNOG Resolution (2015-07-16),https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/,HTA / Regulatory Guidance,2015-07-16,
+11,1,3,CDSCO / NPPA Pharma Sahi Daam,https://nppaipdms.gov.in/,HTA / Regulatory Guidance,2026-03-20,C:\Users\Eshaan\OneDrive\Desktop\access-landscape-tracker\data\raw\in_nppa_cdsco_glp1.txt
+12,2,3,CDSCO / NPPA,https://nppaipdms.gov.in/,HTA / Regulatory Guidance,2025-06-01,
+13,3,3,CDSCO / NPPA,https://nppaipdms.gov.in/,HTA / Regulatory Guidance,2025-03-20,
+14,4,3,CDSCO / Indian Retail Audit,https://nppaipdms.gov.in/,HTA / Regulatory Guidance,2024-01-01,
+15,5,3,CDSCO / NPPA,https://nppaipdms.gov.in/,HTA / Regulatory Guidance,2016-01-01,

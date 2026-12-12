@@ -1,0 +1,41 @@
+// Power BI DAX Measures for GLP-1 Market Access Landscape
+// Import dashboards/access_landscape_model.xlsx (or data/processed/*.csv) into Power BI Desktop.
+
+Total Product-Market Pairs = COUNTROWS('access_status')
+
+Reimbursed Pairs = 
+CALCULATE(
+    COUNTROWS('access_status'),
+    NOT CONTAINSSTRING('access_status'[reimbursement_status], "Not Reimbursed"),
+    NOT CONTAINSSTRING('access_status'[reimbursement_status], "Out-of-Pocket")
+)
+
+Reimbursement Rate % = 
+DIVIDE([Reimbursed Pairs], [Total Product-Market Pairs], 0)
+
+Avg Monthly List Price (USD) = 
+AVERAGE('pricing'[monthly_cost_usd])
+
+Min Monthly List Price (USD) = 
+MIN('pricing'[monthly_cost_usd])
+
+Max Monthly List Price (USD) = 
+MAX('pricing'[monthly_cost_usd])
+
+UK vs India Price Ratio = 
+VAR UKAvg = CALCULATE(AVERAGE('pricing'[monthly_cost_usd]), 'markets'[country_code] = "UK")
+VAR INAvg = CALCULATE(AVERAGE('pricing'[monthly_cost_usd]), 'markets'[country_code] = "IN")
+RETURN
+DIVIDE(UKAvg, INAvg, BLANK())
+
+Total Extracted HTA Quotes = COUNTROWS('quotes_and_evidence')
+
+Reimbursement Status Color = 
+SWITCH(
+    TRUE(),
+    CONTAINSSTRING(SELECTEDVALUE('access_status'[reimbursement_status]), "Not Reimbursed"), "#EF4444",
+    CONTAINSSTRING(SELECTEDVALUE('access_status'[reimbursement_status]), "Out-of-Pocket"), "#EF4444",
+    CONTAINSSTRING(SELECTEDVALUE('access_status'[reimbursement_status]), "Restricted"), "#F59E0B",
+    CONTAINSSTRING(SELECTEDVALUE('access_status'[reimbursement_status]), "Phased"), "#F59E0B",
+    "#22C55E"
+)

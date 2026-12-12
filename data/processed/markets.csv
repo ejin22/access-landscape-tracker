@@ -1,0 +1,4 @@
+﻿market_id,country_name,country_code,currency,hta_body,pricing_authority
+1,United Kingdom,UK,GBP,NICE,DHSC / NHS England
+2,Germany,DE,EUR,G-BA / IQWiG,GKV-Spitzenverband (AMNOG)
+3,India,IN,INR,CDSCO,NPPA (DPCO)

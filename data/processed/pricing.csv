@@ -1,0 +1,16 @@
+﻿price_id,drug_id,market_id,pack_description,list_price,currency,monthly_cost_local,monthly_cost_usd,price_type,source_name,source_url,recorded_date
+1,1,1,1 pre-filled pen (4 doses: 0.25mg / 0.5mg / 1.0mg),73.25,GBP,73.25,93.03,NHS List Price (BNF / NICE),NICE / BNF Drug Tariff,https://www.nice.org.uk/,2026-06-01
+2,2,1,"1 pre-filled pen (4 doses, 2.4mg maintenance)",175.8,GBP,175.8,223.27,NHS List Price (NICE TA875),NICE TA875,https://www.nice.org.uk/guidance/ta875,2026-06-01
+3,3,1,"1 KwikPen (4 weekly doses, 5.0mg)",180.0,GBP,180.0,228.6,NHS List Price (NICE TA1026),NICE TA1026,https://www.nice.org.uk/guidance/ta1026,2026-06-01
+4,4,1,5 x 3ml pre-filled pens (6mg/ml),196.2,GBP,196.2,249.17,NHS List Price (NICE TA664),NICE TA664,https://www.nice.org.uk/guidance/ta664,2026-06-01
+5,5,1,4 pre-filled pens (0.75mg / 1.5mg / 3mg / 4.5mg),73.25,GBP,73.25,93.03,NHS List Price (BNF / NHSBSA),NHSBSA Drug Tariff / BNF,https://www.nhsbsa.nhs.uk/,2026-06-01
+6,1,2,"1 pre-filled pen (4 weekly doses, 1.0mg)",105.0,EUR,105.0,113.4,Lauer-Taxe Pharmacy List Price (est. monthly),G-BA / Lauer-Taxe,https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/,2026-06-01
+7,2,2,"1 FlexTouch pen (4 weekly doses, 2.4mg)",301.9,EUR,301.9,326.05,Private Retail / Lauer-Taxe List Price,Lauer-Taxe / German Pharmacy,https://www.g-ba.de/,2026-06-01
+8,3,2,"1 KwikPen (4 weekly doses, 5.0mg; confidential MFG net)",260.0,EUR,260.0,280.8,Initial List Price (Confidential MFG Rebate),G-BA / Navlin Daily,https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/,2026-06-01
+9,4,2,5 x 3ml pre-filled pens (6mg/ml),245.0,EUR,245.0,264.6,Private Retail / Lauer-Taxe List Price,Lauer-Taxe / German Pharmacy,https://www.g-ba.de/,2026-06-01
+10,5,2,"4 pre-filled pens (1.5mg, 4-week supply)",108.0,EUR,108.0,116.64,Lauer-Taxe Pharmacy List Price (pre-rebate),G-BA / Lauer-Taxe,https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/,2026-06-01
+11,1,3,"1 pre-filled pen (4 doses, 1.0mg maintenance; generics from INR 1,290/mo)",9100.0,INR,9100.0,107.38,Originator MRP (Non-Scheduled NPPA),Retail Pharmacy MRP / NPPA Non-Scheduled,https://nppaipdms.gov.in/,2026-06-01
+12,2,3,"1 pre-filled pen (4 doses, 2.4mg maintenance)",16400.0,INR,16400.0,193.52,Originator MRP (Non-Scheduled NPPA),Retail Pharmacy MRP / Novo Nordisk India,https://nppaipdms.gov.in/,2026-06-01
+13,3,3,4 weekly doses (5.0mg vial/pen),16406.0,INR,16406.0,193.59,Originator MRP (Non-Scheduled NPPA),Eli Lilly India / Retail MRP,https://nppaipdms.gov.in/,2026-06-01
+14,4,3,"Limited import / Victoza 3ml pen benchmark (generic liraglutide ~INR 1,900)",4750.0,INR,9500.0,112.1,Benchmark MRP / Limited Official Availability,Indian Retail Pharmacy Benchmark,https://nppaipdms.gov.in/,2026-06-01
+15,5,3,2 pre-filled pens (1.5mg; 4-week supply = 2 packs),5450.0,INR,10900.0,128.62,Originator MRP (Non-Scheduled NPPA),Apollo Pharmacy / 1mg / NPPA,https://nppaipdms.gov.in/,2026-06-01
